@@ -4,7 +4,7 @@
 
 ### Background
 
-fyuz-em is an incremental puzzle game inspired by Sirnic's Atomas.  The object of the game is to get the highest score possible before the play environment fills up.  Players will need to fuse two objects together using the occasional fuse power-up objects.  The score of each game will be tracked by the number of fusions a player can make before the game ends.  
+fyüz-em is an incremental puzzle game inspired by Sirnic's Atomas.  The object of the game is to get the highest score possible before the play environment fills up.  Players will need to fuse two objects together using the occasional fuse power-up objects.  The score of each game will be tracked by the number of fusions a player can make before the game ends.  
 A more descriptive outline of Collision is defined below in **Functionality & MVP**.  
 
 ### Functionality & MVP  
@@ -60,4 +60,4 @@ This project will be implemented with the following technologies:
 
 ### Bonus features
 Some features this game can include in the future:
-- [ ] TBD
+- [ ] Music to play during game
