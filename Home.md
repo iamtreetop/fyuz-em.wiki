@@ -23,7 +23,7 @@ In addition, this project will include:
 
 This app will consist of a single screen in the center with the gameplay action. Instructions and controls for the game will be found on the right side bar. Links to my Github and LinkedIn will be found on the bottom left corner. The sound control will be included in the right side bar as well.
 
-![wireframes](https://wireframe.cc/D3913r)
+![wireframes](https://github.com/iamtreetop/fyuz-em/blob/main/assets/images/wireframe.png)
 
 ### Architecture and Technologies
 
