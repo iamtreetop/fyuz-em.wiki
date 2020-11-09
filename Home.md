@@ -1,6 +1,6 @@
 ## fyüz-em (Atomas Inspired)
 
-[fyüz-em Live](https://github.com/iamtreetop/fyuz-em)
+[fyüz-em Live](https://iamtreetop.github.io/fyuz-em/)
 
 ### Background
 
